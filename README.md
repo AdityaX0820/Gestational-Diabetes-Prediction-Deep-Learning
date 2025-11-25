@@ -34,7 +34,6 @@ Welcome to the **Gestational Diabetes Prediction Deep Learning** project! This r
 
 ## Dataset
 
-- **Source:** [Insert dataset source or description]
 - **Features:** Clinical measurements, demographic information, pregnancy-related variables.
 - **Preprocessing:** Handling missing values, normalization, feature selection.
 
